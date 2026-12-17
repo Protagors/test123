@@ -1,0 +1,10 @@
+name: Hello CI
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Sveiciens
+        run: echo "Hello GitHub Actions!"
